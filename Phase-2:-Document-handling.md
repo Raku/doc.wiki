@@ -1,5 +1,9 @@
 ### Phase 2 involves more automation to ease the maintenance burden
 
+### UPDATE
+
+AlexDaniel suggests making a pod 6 table, with the appropriate info including page links, which will be given to htmlify.
+
 The general idea is to have the actual source pod files be in another directory. They would be under version control. (I think it wouldn’t be a bad idea to add another extension on those source files, so we would get something like “tables.pod6.source”.) 
 
 The source files would adhere to the rules as listed in Phase 1 with one exception: the “:page-order” key/value entry would NOT be required, because that will be created by the program described later transforms the source files to their final “.pod6” version in the Language directory.
@@ -14,7 +18,7 @@ Here is an example of how 00-POD6-CONTROL’s format might look:
     group: another group name
     ...
 
-The TITLE entry should mirror that in the source file, but the source file has the definitive TITLE. A warning could be generated and the management file could update it if necessary.
+The TITLE entry’s purpose is to help the user manually sort the control file as desired. The TITLE entry should mirror that in the source file, but the source file has the definitive TITLE. A warning could be generated and the management file could update it if necessary.
 
 Somewhere in the doc repo directory would be a Perl 6 pod management program which would be used to:
 
@@ -22,6 +26,17 @@ Somewhere in the doc repo directory would be a Perl 6 pod management program whi
 + from information in the control file, create the pod6 files for the Language directory
 
 The doc repo Makefile should be modified to detect file changes in the source direcrory and rebuild the files in the Language directory before htmlify.p6 uses them.
+
+This is an example directory layout under the Language directory:
+
+    Language/
+      00-POD6-CONTROL
+      arrays.pod6
+      hashes.pod6
+      ...more pod6 files...
+      HTML-SOURCE/
+
+Another way to process the source 
 
 
 
