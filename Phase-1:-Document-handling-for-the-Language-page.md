@@ -2,7 +2,7 @@
 
 Note this phase is the first step toward a more general sorting process. It has been implemented, although the pages and groups sort values have not yet been finalized.
 
-The follow-on proposal for phase 2 is on another page.
+The follow-on proposal for phase 2 is [on another page](https://github.com/perl6/doc/wiki/Phase-2:-Document-handling).
 
 ### Each file must adhere to these rules or it will not be rendered (or possibly rendered improperly):
 
