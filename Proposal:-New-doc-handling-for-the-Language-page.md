@@ -4,9 +4,31 @@ Each file must adhere to these rules or it will not be rendered (or possibly ren
 
 + the file name must end in “.pod6”
 + the file contents must be contained within a “=begin pod/=end pod” block
-+ the file must contain one each of a “=TITLE” and “=SUBTITLE” 
++ the file must contain one line each of a “=TITLE” and “=SUBTITLE” 
 + the “=begin pod” line must have “:page-order<sort-id>” key/value entry for the line’s %config hash; that key’s
   value must follow the convention described below
 
 The “:page-order” value must adhere to the following convention:
+
++ use a three-character ASCII string consisting of, in order:
+
+  1. a letter [A..Z|a..z]
+  2. a digit [0..9]
+  3. a digit [0..9]
+
++ a duplicate sort id within the set of “*.pod6” files will generate an exception during the doc build
+
++ the value [\w00] is to be used for files with grouping category data
+
++ child pages of a group, say with sort value of ‘B00’, will use a value between ‘B01’ and ‘B99’ so they will be listed under group ‘B00’ in value order
+
+The contents of a group page will look something like this
+
+    =begin pod :page-order<A00>
+    =TITLE A
+    =SUBTITLE MIGRATING TO P6
+    =end pod
+
+
+
 
