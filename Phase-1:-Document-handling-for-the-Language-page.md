@@ -1,8 +1,8 @@
 ### As of 2018-07-08, there is a new grouping and sorting method for the pod 6 files in directory doc/Language
 
-Note this is the first step in a more general sorting process. It has been implemented, although the pages and groups sort values have not been finalized yet.
+Note this phase is the first step toward a more general sorting process. It has been implemented, although the pages and groups sort values have not yet been finalized.
 
-The follow-on proposal for step two is on another page.
+The follow-on proposal for phase 2 is on another page.
 
 ### Each file must adhere to these rules or it will not be rendered (or possibly rendered improperly):
 
