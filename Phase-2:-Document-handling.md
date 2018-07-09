@@ -4,7 +4,7 @@
 
 The general idea is to have the actual source pod files be in another directory. They would be under version control. (I think it wouldn’t be a bad idea to add another extension on those source files, so we would get something like “tables.pod6.source”.) 
 
-The source files would adhere to the rules as listed in Phase 1 with one exception: the “:page-order” key/value entry would NOT be required, because that will be created by the program described later transforms the source files to their final “.pod” version in the Language directory.
+The source files would adhere to the rules as listed in Phase 1 with one exception: the “:page-order” key/value entry would NOT be required, because that will be created by the program described later transforms the source files to their final “.pod6” version in the Language directory.
 
 In that same directory would be a control file that would have, on each line, a list of each pod file’s =TITLE as well as the base file name of that pod file (without the .pod6 extension or any extension following it). The file would be the source of the sort order desired when transforming the source files to the final file in the Language directory. It would also be the source of the group names. That file would be under version control, and it should be easy to edit to change the order around at a moment’s notice.
 
