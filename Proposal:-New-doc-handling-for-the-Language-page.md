@@ -1,6 +1,10 @@
-As of 2018-07-08, there is a new grouping and sorting method for the pod 6 files in directory doc/Language:
+## As of 2018-07-08, there is a new grouping and sorting method for the pod 6 files in directory doc/Language:
 
-Each file must adhere to these rules or it will not be rendered (or possibly rendered improperly):
+Note this is the first step in a more general sorting process, and it has been implemented already, although the pages and groups sort values have not been finalized yet.
+
+The follow-on proposal is on another page.
+
+## Each file must adhere to these rules or it will not be rendered (or possibly rendered improperly):
 
 + the file name must end in “.pod6”
 + the file contents must be contained within a “=begin pod/=end pod” delmited block
@@ -20,7 +24,7 @@ The “:page-order” value must adhere to the following convention:
 
 + the value [\w00] is to be used for files with grouping category data
 
-+ child pages of a group, say with sort value of ‘B00’, will use a value between ‘B01’ and ‘B99’ so they will be listed under group ‘B00’ in value order
++ child pages of a group, one for example with sort value of ‘B00’, will use a value between ‘B01’ and ‘B99’ so they will be listed under group ‘B00’ in value order
 
 The contents of a group page will look something like this
 
