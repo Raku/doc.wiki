@@ -1,10 +1,10 @@
-## As of 2018-07-08, there is a new grouping and sorting method for the pod 6 files in directory doc/Language:
+### As of 2018-07-08, there is a new grouping and sorting method for the pod 6 files in directory doc/Language
 
-Note this is the first step in a more general sorting process, and it has been implemented already, although the pages and groups sort values have not been finalized yet.
+Note this is the first step in a more general sorting process. It has been implemented, although the pages and groups sort values have not been finalized yet.
 
-The follow-on proposal is on another page.
+The follow-on proposal for step two is on another page.
 
-## Each file must adhere to these rules or it will not be rendered (or possibly rendered improperly):
+### Each file must adhere to these rules or it will not be rendered (or possibly rendered improperly):
 
 + the file name must end in “.pod6”
 + the file contents must be contained within a “=begin pod/=end pod” delmited block
