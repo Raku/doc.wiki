@@ -23,21 +23,21 @@ A warning could be generated and the management file could update it if necessar
 Somewhere in the doc repo directory would be a Perl 6 pod management program which would be used to:
 
 + create the control file if it doesn’t exist
-+ from information in the control file for the Language directory, create the pod6 files
- (including auto-generated .pod6 filesfor each group title) for each group).
++ from information in the control file for the Language directory, create the .pod6 files
+ (including auto-generated .pod6 files for each group title)
 
-The doc repo Makefile should be modified to detect file changes in the source direcrory and rebuild the files in the Language directory before htmlify.p6 uses them.
+The doc repo Makefile should be modified to detect file changes in the source directory and rebuild the files in the Language directory before htmlify.p6 uses them.
 
 htmlify.p6 will have to be modified to find the newly generated files.
 
 This is an example directory layout under the Language directory:
 
-    Language/
-      00-POD6-CONTROL
-      arrays.pod6
+    Language/.               <== pod6 source dir stays as is
+      00-POD6-CONTROL        <== sorting and grouping info comes from this file
+      0-html-source/         <== target dir for generated files used by htmlify.p6
+      arrays.pod6            <== pod6 source files, authors edit these as needed
       hashes.pod6
       ...more pod6 files...
-      0-html-source/          <== target directory for generated files used by htmlify.p6
 
 
 
