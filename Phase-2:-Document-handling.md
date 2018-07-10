@@ -13,17 +13,21 @@ In that same directory would be a control file (00-POD6-CONTROL) that would have
 Here is an example of how 00-POD6-CONTROL’s format might look:
 
     group: The name of the group
-    TITLE: the desired title FILE: filename
+    the desired title (extracted from file’s TITLE block) stripped-filename
     ... another TITLE...
     group: another group name
     ...
 
-The TITLE entry’s purpose is to help the user manually sort the control file as desired. The TITLE entry should mirror that in the source file, but the source file has the definitive TITLE. A warning could be generated and the management file could update it if necessary.
+The title entry’s purpose is to help the user manually sort the control file as desired. The title
+entry should mirror that in the source file, but the source file has the definitive TITLE.
+A warning could be generated and the management file could update it if necessary.
 
 Somewhere in the doc repo directory would be a Perl 6 pod management program which would be used to:
 
 + create the control file if it doesn’t exist
-+ from information in the control file, create the pod6 files for the Language directory
++ from information in the control file for the Language directory, create the pod6 files (including auto-generated .pod6 files
+for each group auto-generated .pod6 files)
+for each group).
 
 The doc repo Makefile should be modified to detect file changes in the source direcrory and rebuild the files in the Language directory before htmlify.p6 uses them.
 
@@ -35,8 +39,6 @@ This is an example directory layout under the Language directory:
       hashes.pod6
       ...more pod6 files...
       HTML-SOURCE/
-
-Another way to process the source 
 
 
 
