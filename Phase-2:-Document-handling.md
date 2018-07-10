@@ -1,8 +1,6 @@
 ### Phase 2 involves more automation to ease the maintenance burden
 
-### UPDATE
-
-AlexDaniel suggests making a pod 6 table, with the appropriate info including page links, which will be given to htmlify.
+(**NOTE:** @AlexDaniel suggests making a new document: a pod 6 table, with the appropriate info including page links, which will be given to htmlify. [That may be a future improvement])
 
 The general idea is to have the actual source pod files be in another directory. They would be under version control. (I think it wouldn’t be a bad idea to add another extension on those source files, so we would get something like “tables.pod6.source”.) 
 
