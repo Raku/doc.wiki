@@ -12,10 +12,10 @@ In that same directory would be a control file (00-POD6-CONTROL) that would have
 
 Here is an example of how 00-POD6-CONTROL’s format might look:
 
-    group: The name of the group
+    group: The name of the group  # this is the source for an auto-generated pod6 pahe
     the desired title (extracted from file’s TITLE block) stripped-filename
     ... another TITLE...
-    group: another group name
+    group: another group name # ditto: auto-generated group page from this info
     ...
 
 The title entry’s purpose is to help the user manually sort the control file as desired. The title
@@ -25,11 +25,12 @@ A warning could be generated and the management file could update it if necessar
 Somewhere in the doc repo directory would be a Perl 6 pod management program which would be used to:
 
 + create the control file if it doesn’t exist
-+ from information in the control file for the Language directory, create the pod6 files (including auto-generated .pod6 files
-for each group auto-generated .pod6 files)
-for each group).
++ from information in the control file for the Language directory, create the pod6 files
+ (including auto-generated .pod6 filesfor each group title) for each group).
 
 The doc repo Makefile should be modified to detect file changes in the source direcrory and rebuild the files in the Language directory before htmlify.p6 uses them.
+
+htmlify.p6 will have to be modified to find the newly generated files.
 
 This is an example directory layout under the Language directory:
 
@@ -38,7 +39,7 @@ This is an example directory layout under the Language directory:
       arrays.pod6
       hashes.pod6
       ...more pod6 files...
-      HTML-SOURCE/
+      0-html-source/          <== target directory for generated files used by htmlify.p6
 
 
 
