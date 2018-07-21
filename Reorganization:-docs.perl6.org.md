@@ -6,12 +6,12 @@
 
 ### First step, reorg suggestion:
 
-Do not change hidden directories.
+1. Do not change hidden directories.
 
-Move non-English READMEs to the resources/ directory and link to
+2. Move non-English READMEs to the resources/ directory and link to
 them from the English README at the top level.
 
-Directories to be removed or moved:
+3. Directories to be removed or moved:
 
     bin/             # remove
         p6doc        # move to another repo
@@ -19,7 +19,7 @@ Directories to be removed or moved:
     highlghts/       # move to resources/
     template/        # move to resources/
 
-Directories remaining:
+4. Directories remaining:
 
     doc/             # all source pod6 documents for publication
     resources/       # all source docs needed by the build tools
