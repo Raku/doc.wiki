@@ -22,6 +22,9 @@ Directories remaining:
     resources/       # all source docs needed by the build tools
     util/            # all build tools (add suffix to indicate type: shell, Perl 6, etc.)
     build/           # non-versioned,transient directory of build products
-    html/            # non-version, transient directory of html products for publishing
+    html/            # non-versioned, transient directory of html products for publishing
+    lib/
+    xt/
+    t/
 
 ...
