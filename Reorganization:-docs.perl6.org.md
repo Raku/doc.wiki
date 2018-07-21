@@ -13,7 +13,7 @@ them from the English README at the top level.
 
 Directories to be removed or moved:
 
-    bin/.      # remove
+    bin/       # remove
         p6doc  # move to another repo
     assets/    # move to resources/
     highlghts/ # move to resources/
