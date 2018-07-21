@@ -4,7 +4,16 @@
 + tight coupling between presentation rendering and source data
 + no live test for checking major changes
 
-### First step, reorg suggestion: 
+### First step, reorg suggestion:
+
+Do not change hidden directories.
+
+Directories to be removed or moved:
+
+    bin/
+        p6doc  # move to another repo
+
+Directories remaining:
 
     doc/             # all source pod6 documents for publication
     resources/       # all source docs needed by the build tools
