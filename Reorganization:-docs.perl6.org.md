@@ -1,5 +1,15 @@
-Problems with the current setup:
+### Problems with the current setup:
 
 + fragile
 + tight coupling between presentation rendering and source data
 + no live test for checking major changes
+
+### First step, reorg suggestion: 
+
+    doc/             # all source pod6 documents for publication
+    resources/       # all source docs needed by the build tools
+    util/            # all build tools (add suffix to indicate type: shell, Perl 6, etc.)
+    build/           # non-versioned,transient directory of build products
+    html/            # non-version, transient directory of html products for publishing
+
+...
