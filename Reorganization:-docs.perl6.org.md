@@ -14,7 +14,7 @@ Directories to be removed or moved:
         p6doc  # move to another repo
     assets/    # move to resources/
     highlghts/ # move to resources/
-    templates/ # move to resources/
+    template/  # move to resources/
 
 Directories remaining:
 
@@ -23,6 +23,7 @@ Directories remaining:
     util/            # all build tools (add suffix to indicate type: shell, Perl 6, etc.)
     build/           # non-versioned,transient directory of build products
     html/            # non-versioned, transient directory of html products for publishing
+    writing-docs/    # information for contributors
     lib/
     xt/
     t/
