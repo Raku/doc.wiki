@@ -10,8 +10,11 @@ Do not change hidden directories.
 
 Directories to be removed or moved:
 
-    bin/
+    bin/.      # remove
         p6doc  # move to another repo
+    assets/    # move to resources/
+    highlghts/ # move to resources/
+    templates/ # move to resources/
 
 Directories remaining:
 
