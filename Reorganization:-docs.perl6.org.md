@@ -8,6 +8,9 @@
 
 Do not change hidden directories.
 
+Move non-English READMEs to the resources/ directory and link to
+them from the English README at the top level.
+
 Directories to be removed or moved:
 
     bin/.      # remove
