@@ -13,7 +13,10 @@ BRL-CAD C/C++ ray-tracing liraries.
 I recommend BRL-CAD because I supported it for many years and used Perl 5 with it,
 and Perl 6 would be a much better fit. The team leaders and the rest of the
 community are very friendly and welcoming, and that carries a lot of weight
-when evaluating a project to join.
+when evaluating a project to join. It’s also a very international community
+with contributors from all over the world.
 
 But there are many GSOC projects, and one can find many that could use a Perl 6
 interface in one way or another.
+
+I wish you good hunting!
