@@ -8,7 +8,7 @@ project for many years. This summer, as in the past several years, BRL-CAD is th
 lead for a consortium of several FOSS CAD projects. If you go to <https://summerofcode.withgoogle.com/organizations> and search for “brlcad” you
 will see one student project uses Python. There is no reason why Perl 6 could not
 be used equivently in BRL-CAD as a wrapper and glue language around the very stable
-BRL-CAD C/C++ ray-tracing liraries.
+BRL-CAD C/C++ ray-tracing libraries.
 
 I recommend BRL-CAD because I supported it for many years and used Perl 5 with it,
 and Perl 6 would be a much better fit. The team leaders and the rest of the
