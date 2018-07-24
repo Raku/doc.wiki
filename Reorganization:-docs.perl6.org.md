@@ -4,7 +4,7 @@
 + tight coupling between presentation rendering and source data
 + no live test for checking major changes
 
-### First step, reorg suggestion:
+### First step, reorg suggestion [**WIP**]:
 
 1. Do not change hidden directories.
 
