@@ -9,7 +9,7 @@
 1. Do not change hidden directories.
 
 2. Move non-English READMEs to the resources/ directory and link to
-them from the English README at the top level.
+them from the English README at the top level. [*DONE*]
 
 3. Directories to be removed or moved:
 
