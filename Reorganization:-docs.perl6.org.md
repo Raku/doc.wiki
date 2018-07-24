@@ -31,4 +31,15 @@ them from the English README at the top level. [**DONE**]
         xt/
         t/
 
+### Robustness proposal [**WIP**]:
+
+1. add comments to htmlify.p6 and other documents to explain the doc build process
+
+2. make build subs more generic, less coupled to specific directories
+
+3. consider forking pod2onepage to doc repo
+
+4. expand on ease of maintenance via a control file for a major pod6 source directory such as **Language**
+
+
 ...
