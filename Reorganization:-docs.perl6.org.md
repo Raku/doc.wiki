@@ -43,4 +43,14 @@ them from the English README at the top level. [**DONE**]
 
 ### The control file [WIP]
 
-...
+The control file is located in the appropriate pod 6 source directory and is used as
+an easy-to-see source for the order and sectioning of a set of files. In the
+current reorganization effort it is located as shown:
+
+    doc/
+        Language/
+            00-POD6-CONTROL
+            ...pod 6 source files...
+
+The format of the control file is shown in the current doc subdirectory of
+the perl6/doc repository.
