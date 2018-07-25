@@ -4,7 +4,7 @@
 + tight coupling between presentation rendering and source data
 + no live test for checking major changes
 
-### Reorganization proposal [**WIP**]:
+### Reorganization proposal [WIP]:
 
 1. Do not change hidden directories.
 
@@ -31,7 +31,7 @@ them from the English README at the top level. [**DONE**]
         xt/
         t/
 
-### Robustness proposal [**WIP**]:
+### Robustness proposal [WIP]:
 
 1. add comments to htmlify.p6 and other documents to explain the doc build process
 
