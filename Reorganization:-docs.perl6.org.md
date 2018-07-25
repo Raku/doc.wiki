@@ -33,11 +33,11 @@ them from the English README at the top level. [**DONE**]
 
 ### Robustness proposal [WIP]:
 
-1. add comments to htmlify.p6 and other documents to explain the doc build process
+1. add comments to **htmlify.p6** and other documents to explain the **doc** build process
 
 2. make build subs more generic, less coupled to specific directories
 
-3. consider forking pod2onepage to doc repo
+3. consider forking **pod2onepage** to the doc repo
 
 4. expand on ease of maintenance via a control file for a major pod6 source directory such as **Language**
 
@@ -52,5 +52,5 @@ current reorganization effort it is located as shown:
             00-POD6-CONTROL
             ...pod 6 source files...
 
-The format of the control file can be seen in the current control file in th **doc** subdirectory of
-the *&perl6/doc** repository.
+The format of the control file can be seen in the current control file in the **doc** subdirectory of
+the **perl6/doc** repository.
