@@ -41,5 +41,6 @@ them from the English README at the top level. [**DONE**]
 
 4. expand on ease of maintenance via a control file for a major pod6 source directory such as **Language**
 
+### The control file [WIP]
 
 ...
