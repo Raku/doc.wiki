@@ -52,5 +52,5 @@ current reorganization effort it is located as shown:
             00-POD6-CONTROL
             ...pod 6 source files...
 
-The format of the control file is shown in the current doc subdirectory of
-the perl6/doc repository.
+The format of the control file can be seen in the current control file in th **doc** subdirectory of
+the *&perl6/doc** repository.
