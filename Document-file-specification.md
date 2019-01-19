@@ -10,7 +10,7 @@ Let's see first what kinds of metadata we are using.
 
 There are several pieces of metadata.
 
-1. A broad *topic", which is contained *in the directory it occupies in the repository*. There are `Language`, `Type` and `Program` documents.
+1. A broad *topic*, which is contained *in the directory it occupies in the repository*. There are `Language`, `Type` and `Program` documents.
 2. A *narrow topic*, which is implicit in the file name. For instance, some `Language` files that deal with transition from perl5 to 6 get special treatment when processed.
 3. A *section*, which is conceptually the same as above, only it's processed by a different file and contained in the [00-POD-CONTROL](https://github.com/perl6/doc/blob/master/doc/Language/00-POD6-CONTROL) file. This is essentially used to generate the [`language.html`](https://docs.perl6.org/language.html) page.
 4. A `tag` at the beginning of the file, `=begin pod :tag<perl6>`. It's apparently unused, although it's a well-intentioned way of establishing a *topic* as in the first item above.
@@ -28,4 +28,24 @@ So, here's the spec proposal
 4. Reference documents will include a definition which will be compulsory and, if possible, checked against actual definition in Rakudo.
 5. Documentation will include no code that could produce side effects in the pre-compilation phase.
 
-Internal metadata is good, and Pod6 does have a nice way of simply using it. 
+Internal metadata is good, and Pod6 does have a nice way of simply using it.
+
+## Document content
+
+The documents provide not only content to be rendered in different ways, but also some sections are rendered in secondary `syntax` and method name files. How it's rendered depends on meta data
+
+## Document content metadata
+
+There are several types of document content metadata
+1. Rakudo version metadata. Right now, this is not really coded as such, but as plain text, as in "This feature was introduced in Rakudo version whatever".
+2. Rakudo-specific or Perl 6-generic. In the same way, this is simply described as content.
+3. Rakudo bugs. This is related to the previous item, but it should be dealt with specifically, as said in [this issue](https://github.com/perl6/doc/issues/1486).
+4. Indexing metadata. Again, there are several types of this indexing metadata. 
+    1. Explicit or implicit. There are some implicit rules that make something (for instance, class methods) to show up in the index with a certain form. Explicit indexing uses Pod6's `X<>` form.
+    2. Index category, which are broad categories used mainly for search index presentation.
+    3. Index kind and subkind. `kind` is used for creating new, secondary content, additionally. `subkind` is probably not used, but would be hard pressed to tell if it does.
+
+1 to 3 are not really used right now. And 4 has some obscure rules that are difficult to parse even for people who have been working with them for some time. There are not clear rules, either, on what should be indexed and why, or what categories, kinds or even subkinds should be used with them. So we will have to find out the [indexing rules](https://github.com/perl6/doc/issues/2575) before actually proposing new ones.
+
+
+
