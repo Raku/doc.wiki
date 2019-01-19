@@ -28,6 +28,8 @@ The generation process is as follows:
     - perl5 functions are handled separately to perl6 functions and included in the search js
     - two categories of extra pages - for syntax and for routines are generated.
 
+The [document file specification page](https://github.com/perl6/doc/wiki/Document-file-specification) describes also what's the current state regarding document source and metadata.
+
 ## Weaknesses
 This system has been cultivated over a long period of time by various individuals. This has led to:
 - functions spread around `htmlify.p6`, `manage-page-order.p6`, `Pod::To::HTML`,
@@ -67,6 +69,8 @@ that when someone translates it into another language (highly desirable), the wh
     - Templates are used to produce different formats, eg., HTML, md
     - A config file is used to map source & secondary pod files in the collection to multiple or a single output.
     - The default would be html output to a single page.
+
+Additionally, it is very important that we [use a specification of the document file](https://github.com/perl6/doc/wiki/Document-file-specification) to be able to ascertain whether a document is valid or not.
 
 # Targets and References
 Since the documentation makes extensive use of links to other parts of the documentation, care needs to be given to targets. In the Constraints section, some constraints are placed on a target for a cross-documentation reference.
