@@ -1,4 +1,4 @@
-In the path towards a [new documentation system](), we need to settle on a specification of the document page format first. There's no such thing now, although there are some tests that check certain aspects of the documentation (and the rest of the files in the repository). Let's see what a documentation page really is.
+In the path towards a [new documentation system](https://github.com/perl6/doc/wiki/A-Redesign-of-the-Perl-6-Documentation-System), we need to settle on a specification of the document page format first. There's no such thing now, although there are some tests that check certain aspects of the documentation (and the rest of the files in the repository). Let's see what a documentation page really is.
 
 1. Content in Pod6 format.
 2. Document metadata
@@ -44,8 +44,11 @@ There are several types of document content metadata
     1. Explicit or implicit. There are some implicit rules that make something (for instance, class methods) to show up in the index with a certain form. Explicit indexing uses Pod6's `X<>` form.
     2. Index category, which are broad categories used mainly for search index presentation.
     3. Index kind and subkind. `kind` is used for creating new, secondary content, additionally. `subkind` is probably not used, but would be hard pressed to tell if it does.
+5. Class hierarchy metadata. This data is right now in [`type-graph.txt`](https://github.com/perl6/doc/blob/master/type-graph.txt), which causes lots of asynchrony problems: [classes not included]8https://github.com/perl6/doc/issues/2418) and [classes included but not documented](https://github.com/perl6/doc/issues/2302). This is used for two different things, if I'm not wrong (which I might be): to generate the type graph (obviously), but also to by htmlify.p6 to generate and append methods for all super-classes and mixed-in roles.
 
 1 to 3 are not really used right now. And 4 has some obscure rules that are difficult to parse even for people who have been working with them for some time. There are not clear rules, either, on what should be indexed and why, or what categories, kinds or even subkinds should be used with them. So we will have to find out the [indexing rules](https://github.com/perl6/doc/issues/2575) before actually proposing new ones.
+
+5 is heavily used, but it's not clear if this thing is really needed, or current introspection facilities will do a better job. Besides, type-graph is actually out of sync with the actual documentation, and it might be even worse, because class hierarchies might have changed. 
 
 
 
