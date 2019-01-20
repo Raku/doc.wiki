@@ -1,4 +1,4 @@
-Following work to get categories into the landing page, and after consulting with JJ and Tom Browder, the following is a proposal for redesigning the documentation system.
+Following work to get categories into the landing page, and after consulting with JJ and Tom Browder, the following is a proposal for redesigning the documentation system. This follows (maybe supersedes) [Tom Browder's previous attempt at redesign](https://github.com/perl6/doc/wiki/A-Redesign-of-the-Perl-6-Documentation-System)
 
 # Current state
 
