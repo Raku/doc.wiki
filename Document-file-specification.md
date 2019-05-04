@@ -23,11 +23,12 @@ There are several pieces of metadata.
 So, here's the spec proposal
 1. All metadata should be included as pod config in the `=begin pod` line.
 2. The documents should have a topic with three possible values: Reference, Tutorial or Runtime (equivalent to the actual Type, Language and Runtime). All of these might have subtopics.
-    1. Reference would have the possible values: `unit` (class, role), `routine` (functions that are defined outside classes), or `statement` (whatever is not any of those, such as `use` or `unit`). 
+    1. Reference would have the possible values: `unit` (class, role) (or possibly `package`), `routine` (functions that are defined outside classes), or `statement` (whatever is not any of those, such as `use` or `unit`). 
     2. Language will have as many subtopics as sections now. 
 3. Title and subtitle will be compulsory.
 4. Reference documents will include a definition which will be compulsory and, if possible, checked against actual definition in Rakudo.
 5. Documentation will include no code that could produce side effects in the pre-compilation phase.
+6. Superclasses and roles will be obtained from instrospection. If some class needs to be hidden (NQP classes, for instance, or maybe native), metadata should be indicated to do so.
 
 Internal metadata is good, and Pod6 does have a nice way of simply using it.
 
@@ -47,7 +48,7 @@ There are several types of document content metadata
     3. Index kind and subkind. `kind` is used for creating new, secondary content, additionally. `subkind` is probably not used, but would be hard pressed to tell if it does.
     4. "Real name". In many cases, the name of the thing you are indexing can't be (easily) used in URLs. Having a "real name" will help for indexing and search purposes.
 
-5. Class hierarchy metadata. This data is right now in [`type-graph.txt`](https://github.com/perl6/doc/blob/master/type-graph.txt), which causes lots of asynchrony problems: [classes not included]8https://github.com/perl6/doc/issues/2418) and [classes included but not documented](https://github.com/perl6/doc/issues/2302). This is used for two different things, if I'm not wrong (which I might be): to generate the type graph (obviously), but also to by htmlify.p6 to generate and append methods for all super-classes and mixed-in roles.
+5. Class hierarchy metadata. This data is right now in [`type-graph.txt`](https://github.com/perl6/doc/blob/master/type-graph.txt), which causes lots of asynchrony problems: [classes not included](https://github.com/perl6/doc/issues/2418) and [classes included but not documented](https://github.com/perl6/doc/issues/2302). This is used for two different things, if I'm not wrong (which I might be): to generate the type graph (obviously), but also to by htmlify.p6 to generate and append methods for all super-classes and mixed-in roles. This is also now document-level metadata, it should maybe be moved to class-level metadata.
 
 1 to 3 are not really used right now. And 4 has some obscure rules that are difficult to parse even for people who have been working with them for some time. There are not clear rules, either, on what should be indexed and why, or what categories, kinds or even subkinds should be used with them. So we will have to find out the [indexing rules](https://github.com/perl6/doc/issues/2575) before actually proposing new ones.
 
