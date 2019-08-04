@@ -21,7 +21,7 @@ There are several pieces of metadata.
 1 to 3 above are *external* to the file. 4 to 6 are *internal*. 2 and 3 are roughly the same, but they are dealt with in different ways. 2 and 4 are also roughly the same, but 4 is apparently unused and there's no specification of what values it should take and how to deal with them.
 
 So, here's the spec proposal
-1. All metadata should be included as pod config in the `=begin pod` line.
+1. All metadata should be included as pod config in the `=begin pod` line. (Note that the '=begin pod' line should be the first non-comment line in the file, there should be no other '=begin pod' line in the file, and the matching '=end pod' line should be the last non-comment line in the file.)
 2. The documents should have a topic with three possible values: Reference, Tutorial or Runtime (equivalent to the actual Type, Language and Runtime). All of these might have subtopics.
     1. Reference would have the possible values: `unit` (class, role) (or possibly `package`), `routine` (functions that are defined outside classes), or `statement` (whatever is not any of those, such as `use` or `unit`). 
     2. Language will have as many subtopics as sections now. 
