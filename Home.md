@@ -2,7 +2,7 @@ Welcome to the doc wiki!
 
 See Navigation on the right for various topics.
 
-Most recently, this page hosted notes about potential [redesigns](Redesign-2019).
+_Most recently, this page hosted notes about potential [redesigns](Redesign-2019)._
 
 ## Blockers
 * :x: The [build of html documentation](https://github.com/Raku/doc/issues/3904) has been broken since at least July 2021.
