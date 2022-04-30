@@ -1,16 +1,19 @@
 Welcome to the doc wiki!
 
-Here are a bunch of things related to Raku official documentation. Below a guide to make your navigation easier.
+See Navigation on the right for various topics.
 
-## Redesign of the Raku documentation system
+Most recently, this page hosted notes about potential [redesigns](Redesign-2019).
 
-The original design of the documentation system comes from the pre-Christmas release dark times. It's been (mostly) working ever since, but it's showing its age. Here are a few proposals for its change.
+## Blockers
+* The [build of html documentation](https://github.com/Raku/doc/issues/3904) has been broken since at least July 2021.
 
-* It would be interesting to first [have a look at the objectives](Ultimate-objectives-of-the-Perl-6-documentation-tooling) we want to achieve with this redesign.
-* [A Redesign of the Raku Documentation System](A-Redesign-of-the-Perl-6-Documentation-System) by Richard Hainsworth is probably the most complete. 
-* Previously, Tom Browder proposed a [reorganization](https://github.com/perl6/doc/wiki/Reorganization:-docs.perl6.org).
-* Even before that, ab5tract proposed a [p6doc server](https://github.com/perl6/doc/wiki/Proposal:-p6doc-server)
-* Any redesign will need a [test suite](Test-suite-for-html-rendered-perl6-documentation-source). Richard Hainsworth proposed one.
-* Redesign should start with a reformulation of data and metadata for files in the repository. Here's a [proposal for the document file specs](Document-file-specification).
+## Projects
 
-From time to time, a squashathon is proposed. [Here's a guide on how to work with that](https://github.com/perl6/doc/wiki/Docs&Tools-Squashathon).
+The [issues list](https://github.com/Raku/doc/issues/) contains many requests, wishlist items, potential improvements,
+and bugs. Need to map these out into specific action plans, some of which can be resolved by PRs already in progress,
+some which will require discussion, and some which require a simple matter of programming to resolve.
+
+## Community
+There are a limited number of folks working on Raku/doc and related issues, and it's important that we
+communicate as a team. Starting in May of 2022, there will be some sort of (probably) monthly "call". Reach out to
+`[Coke]` on IRC (see https://raku.org/community/irc) if you want to join (it will a private meeting but easy to get an invite)
