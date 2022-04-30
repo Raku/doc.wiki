@@ -5,7 +5,9 @@ See Navigation on the right for various topics.
 _Most recently, this page hosted notes about potential [redesigns](Redesign-2019)._
 
 ## Blockers
-* :x: The [build of html documentation](https://github.com/Raku/doc/issues/3904) has been broken since at least July 2021.
+### html build
+
+The [build of html documentation](https://github.com/Raku/doc/issues/3904) has been broken since at least July 2021, due to what looks like a bug in Documentable. While restoring the existing build would be nice, it could be an option to switch to a completely different mechanism (and rendered site) that is already available for testing.
 
 ## Projects
 
