@@ -11,7 +11,7 @@ The [build of html documentation](https://github.com/Raku/doc/issues/3904) has b
 
 ## Projects
 
-The [issues list](https://github.com/Raku/doc/issues/) contains many requests, wishlist items, potential improvements,
+The [issues list](https://github.com/Raku/doc/issues/) and this wiki itself contain many requests, wishlist items, potential improvements,
 and bugs. Need to map these out into specific action plans, some of which can be resolved by PRs already in progress,
 some which will require discussion, and some which require a simple matter of programming to resolve.
 
