@@ -17,6 +17,8 @@ The [issues list](https://github.com/Raku/doc/issues/) and this wiki itself cont
 and bugs. Need to map these out into specific action plans, some of which can be resolved by PRs already in progress,
 some which will require discussion, and some which require a simple matter of programming to resolve.
 
+### Dynamic site
+
 ## Community
 There are a limited number of folks working on Raku/doc and related issues, and it's important that we
 communicate as a team. Starting in May of 2022, there will be some sort of (probably) monthly "call". Reach out to
