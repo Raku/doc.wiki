@@ -18,6 +18,7 @@ and bugs. Need to map these out into specific action plans, some of which can be
 some which will require discussion, and some which require a simple matter of programming to resolve.
 
 ### Dynamic site
+There has been a long standing request to consider migrating the site to a dynamically generated one instead of a statically generated one. There is an effort started some time ago that is available for testing. [source](https://github.com/Altai-man/docs.raku.org).  This site includes *many* changes, however, not just static to dynamic: new styles, runnable code snippets, updated search, JS, and may be considered a potential solution to several logged issues.
 
 ## Community
 There are a limited number of folks working on Raku/doc and related issues, and it's important that we
