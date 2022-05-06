@@ -4,7 +4,9 @@ See Navigation on the right for various topics.
 
 _Most recently, this page hosted notes about potential [redesigns](Redesign-2019)._
 
-## Blockers
+Note: Several of the ticket categories here require review to update status/labels on individual tickets.
+
+## [Blockers](https://github.com/Raku/doc/labels/Blocker)
 ### html build
 
 The [build of html documentation](https://github.com/Raku/doc/issues/3904) has been broken since at least July 2021; Current issues appears to be a bug in Documentable. While restoring the existing build would be nice, it could be an option to switch to a completely different mechanism (and rendered site) that is already available for testing.
@@ -24,3 +26,6 @@ There has been a long standing request to consider migrating the site to a dynam
 There are a limited number of folks working on Raku/doc and related issues, and it's important that we
 communicate as a team. Starting in May of 2022, there will be some sort of (probably) monthly "call". Reach out to
 `[Coke]` on IRC (see https://raku.org/community/irc) if you want to join (it will a private meeting but easy to get an invite)
+
+## Documentation
+Any tickets tagged "Docs" should be for updates or new documentation. We should consider a separate tag for tickets that impact the documentation but are not about a particular feature, e.g. [marking which version a feature is part of](https://github.com/Raku/doc/issues/302), and yet again about editorial concerns about styleguide changes, etc.
