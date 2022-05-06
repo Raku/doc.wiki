@@ -29,7 +29,7 @@ communicate as a team. Starting in May of 2022, there will be some sort of (prob
 
 If you're reading this and on IRC, please join the newly created #raku-doc on IRC.
 
-## (Actual) Documentation
+## (Actual) [Documentation](https://github.com/Raku/doc/labels/docs)
 Any tickets tagged "Docs" should be for updates or new documentation. We should consider a separate tag for tickets that impact the documentation but are not about a particular feature, e.g. [marking which version a feature is part of](https://github.com/Raku/doc/issues/302), and yet again about editorial concerns about styleguide changes, etc.
 
 ## Ongoing Work
