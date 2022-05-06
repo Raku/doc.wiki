@@ -27,5 +27,7 @@ There are a limited number of folks working on Raku/doc and related issues, and 
 communicate as a team. Starting in May of 2022, there will be some sort of (probably) monthly "call". Reach out to
 `[Coke]` on IRC (see https://raku.org/community/irc) if you want to join (it will a private meeting but easy to get an invite)
 
+If you're reading this and on IRC, please join the newly created #raku-doc on IRC.
+
 ## Documentation
 Any tickets tagged "Docs" should be for updates or new documentation. We should consider a separate tag for tickets that impact the documentation but are not about a particular feature, e.g. [marking which version a feature is part of](https://github.com/Raku/doc/issues/302), and yet again about editorial concerns about styleguide changes, etc.
