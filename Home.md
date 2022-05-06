@@ -31,3 +31,8 @@ If you're reading this and on IRC, please join the newly created #raku-doc on IR
 
 ## Documentation
 Any tickets tagged "Docs" should be for updates or new documentation. We should consider a separate tag for tickets that impact the documentation but are not about a particular feature, e.g. [marking which version a feature is part of](https://github.com/Raku/doc/issues/302), and yet again about editorial concerns about styleguide changes, etc.
+
+## Ongoing Work
+After every Rakudo compiler release, we should
+* Create a ticket from the ChangeLog with a checklist for each documentation-worthy change
+* Update the required Rakudo version to run the test suite in xt/01-raku-version.t
