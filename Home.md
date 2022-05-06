@@ -39,5 +39,5 @@ There are several issues related to the docs.raku.org site; These include some m
 
 ## Ongoing Work
 After every Rakudo compiler release, we should
-* Create a ticket from the ChangeLog with a checklist for each documentation-worthy change
+* Create a ticket from the ChangeLog with a checklist for each documentation-worthy change (Can we automate this?)
 * Update the required Rakudo version to run the test suite in xt/01-raku-version.t
