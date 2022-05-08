@@ -27,9 +27,11 @@ There has been a long standing request to consider migrating the site to a dynam
 ## Community
 There are a limited number of folks working on Raku/doc and related issues, and it's important that we
 communicate as a team. Starting in May of 2022, there will be some sort of (probably) monthly "call". Reach out to
-`[Coke]` on IRC (see https://raku.org/community/irc) if you want to join (it will a private meeting but easy to get an invite)
+`[Coke]` on IRC (see https://raku.org/community/irc) if you want to join (it will be a private meeting but easy to get an invite)
 
 If you're reading this and on IRC, please join the newly created #raku-doc on IRC.
+
+Interested attendees: [@coke](https://github.com/coke), [@Altai-man](https://github.com/Altai-man)
 
 Squashathons - we used to be able to get folks together regularly to hack on raku/rakudo/doc issues, but this seems to have stopped. We should probably remove references to this from our meta docs: https://github.com/Raku/doc/issues/4066
 
