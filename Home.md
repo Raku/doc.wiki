@@ -13,6 +13,8 @@ The [build of html documentation](https://github.com/Raku/doc/issues/3904) has b
 
 Update: Per JJ, the build is working fine, it's the documentation about how to build the site that needs updating. Call scheduled Mar-09 2022 to discuss, at which point we can fix the README (and probably close several related issues about the topic)
 
+Blocked tickets include: [#4072](https://github.com/Raku/doc/issues/4072) | [#4071](https://github.com/Raku/doc/issues/4071) | [#4067](https://github.com/Raku/doc/issues/4067) | [label:build](https://github.com/Raku/doc/issues?q=is%3Aissue+is%3Aopen+label%3Abuild+)
+
 ## Projects
 
 The [issues list](https://github.com/Raku/doc/issues/) and this wiki itself contain many requests, wishlist items, potential improvements,
