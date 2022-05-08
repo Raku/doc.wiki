@@ -32,7 +32,7 @@ Added a new channel, #raku-doc
 ### Meeting
 There are a limited number of folks working on Raku/doc and related issues, and it's important that we
 communicate as a team. Starting in May of 2022, there will be some sort of (probably) monthly "call". Reach out to
-`[Coke]` on IRC (see https://raku.org/community/irc) if you want to join (it will be a private meeting but easy to get an invite)
+`[Coke]` or on `#raku-doc` on IRC (see https://raku.org/community/irc) if you want to join (it will be a private meeting but easy to get an invite)
 
 If you're reading this and on IRC, please join the newly created #raku-doc on IRC.
 
