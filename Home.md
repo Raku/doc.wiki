@@ -17,6 +17,8 @@ Blocked tickets include: [#4072](https://github.com/Raku/doc/issues/4072) | [#40
 
 ## Projects
 
+Many items raised in this [RSC meeting](https://github.com/Raku/Raku-Steering-Council/blob/main/minutes/20220402.md)
+
 The [issues list](https://github.com/Raku/doc/issues/) and this wiki itself contain many requests, wishlist items, potential improvements,
 and bugs. Need to map these out into specific action plans, some of which can be resolved by PRs already in progress,
 some which will require discussion, and some which require a simple matter of programming to resolve.
