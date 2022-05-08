@@ -9,9 +9,9 @@ Note: Several of the ticket categories here require review to update status/labe
 ## [Blockers](https://github.com/Raku/doc/labels/Blocker)
 ### html build
 
-The [build of html documentation](https://github.com/Raku/doc/issues/3904) has been broken since at least July 2021; Current issues appears to be a bug in Documentable. While restoring the existing build would be nice, it could be an option to switch to a completely different mechanism (and rendered site) that is already available for testing.
+The [build of html documentation](https://github.com/Raku/doc/issues/3904) has ~been broken~ mis-documented since at least July 2021; Current issues appears to a legacy (but documented) build command triggering a bug in Documentable. While restoring the existing build would be nice, it could be an option to switch to a completely different mechanism (and rendered site) that is already available for testing.
 
-**Update**: Per JJ, the build is working fine, it's the documentation about how to build the site that needs updating. Call scheduled Mar-09 2022 to discuss, at which point we can fix the README (and probably close several related issues about the topic)
+**Update**: Per JJ, the build is working fine, it's the documentation about how to build the site that needs updating (updated text above). Call scheduled Mar-09 2022 between JJ & DevOps, at which point we can fix the README (and probably close several related issues about the topic)
 
 Blocked tickets include: [#4072](https://github.com/Raku/doc/issues/4072) | [#4071](https://github.com/Raku/doc/issues/4071) | [#4067](https://github.com/Raku/doc/issues/4067) | [label:build](https://github.com/Raku/doc/issues?q=is%3Aissue+is%3Aopen+label%3Abuild+) | [label:site](https://github.com/Raku/doc/issues?q=is%3Aissue+is%3Aopen+label%3Asite+)
 
