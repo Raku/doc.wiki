@@ -46,11 +46,16 @@ Squashathons - we used to be able to get folks together regularly to hack on rak
 ## (Actual) [Documentation](https://github.com/Raku/doc/labels/docs)
 Any tickets tagged "Docs" should be for updates or new documentation. We should consider a separate tag for tickets that impact the documentation but are not about a particular feature, e.g. [marking which version a feature is part of](https://github.com/Raku/doc/issues/302), and yet again about editorial concerns about styleguide changes, etc.
 
+Recommendation of ordering:
+* Anything simple so we can close the ticket
+* Checklists for release information in reverse order (newest first)
+* Oldest tickets first
+
 ## [Site](https://github.com/Raku/doc/labels/site)
 There are several issues related to the docs.raku.org site; These include some major project items (above), but also potential changes to styles, presentation, bugs in certain browsers, etc.
 
 ## Ongoing Work
 After every Rakudo compiler release, we should
-* Create a ticket from the ChangeLog with a checklist for each documentation-worthy change (Can we automate this?)
+* Create a ticket from the ChangeLog with a checklist for each documentation-worthy change
 * Update the required Rakudo version to run the test suite in xt/01-raku-version.t
 * Cut a documentation release? [#2690](https://github.com/Raku/doc/issues/2690)
