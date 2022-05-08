@@ -25,6 +25,11 @@ some which will require discussion, and some which require a simple matter of pr
 There has been a long standing request to consider migrating the site to a dynamically generated one instead of a statically generated one. There is an effort started some time ago that is available for testing. [temporarily hosted sample](http://164.90.207.89:10010/); [source](https://github.com/Altai-man/docs.raku.org).  This site includes *many* changes, however, not just static to dynamic: new styles, runnable code snippets, updated search, JS, and may be considered a potential solution to several logged issues.
 
 ## Community
+
+### IRC
+Added a new channel, #raku-doc
+
+### Meeting
 There are a limited number of folks working on Raku/doc and related issues, and it's important that we
 communicate as a team. Starting in May of 2022, there will be some sort of (probably) monthly "call". Reach out to
 `[Coke]` on IRC (see https://raku.org/community/irc) if you want to join (it will be a private meeting but easy to get an invite)
@@ -33,6 +38,7 @@ If you're reading this and on IRC, please join the newly created #raku-doc on IR
 
 Interested attendees: [@coke](https://github.com/coke), [@Altai-man](https://github.com/Altai-man)
 
+### Squashathons
 Squashathons - we used to be able to get folks together regularly to hack on raku/rakudo/doc issues, but this seems to have stopped. We should probably remove references to this from our meta docs: https://github.com/Raku/doc/issues/4066
 
 ## (Actual) [Documentation](https://github.com/Raku/doc/labels/docs)
