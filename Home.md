@@ -49,6 +49,10 @@ Recommendation of ordering:
 * Checklists for release information in reverse order (newest first)
 * Oldest tickets first
 
+Documentation in related projects: Should also consider efforts around:
+* nqp opcode documentation
+* moarvm architectural documentation
+
 ## [Site](https://github.com/Raku/doc/labels/site)
 There are several issues related to the docs.raku.org site; These include some major project items (above), but also potential changes to styles, presentation, bugs in certain browsers, etc.
 
