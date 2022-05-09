@@ -1,14 +1,11 @@
-Welcome to the doc wiki!
+Welcome to the raku/doc wiki!
 
-See Navigation on the right for various topics.
+This page is intended to show an overview of current efforts and future plans related to documentation, both for volunteers (see _Community_ below) and interested parties.
 
-_Most recently, this page hosted notes about potential [redesigns](Redesign-2019)._
+If you are working on something for Raku documentation, please be sure it's listed here; Please also ask to join to the monthly call so we can discuss planning.
 
-Note: Several of the ticket categories here require review to update status/labels on individual tickets.
-
-## [Blockers](https://github.com/Raku/doc/labels/Blocker)
+##  [Blockers](https://github.com/Raku/doc/labels/Blocker)
 ### html build
-
 The [build of html documentation](https://github.com/Raku/doc/issues/3904) has ~been broken~ mis-documented since at least July 2021; Current issue appears to be the legacy documented build command triggering a bug in Documentable. While restoring the existing build would be nice, it could be an option to switch to a completely different mechanism (and rendered site) that is already available for testing.
 
 **Update**: Per JJ, the build is working fine, it's the documentation about how to build the site that needs updating (updated text above). Call scheduled Mar-09 2022 between JJ & DevOps, at which point we can fix the README (and probably close several related issues about the topic)
@@ -51,8 +48,6 @@ Recommendation of ordering:
 * Anything simple so we can close the ticket
 * Checklists for release information in reverse order (newest first)
 * Oldest tickets first
-
-
 
 ## [Site](https://github.com/Raku/doc/labels/site)
 There are several issues related to the docs.raku.org site; These include some major project items (above), but also potential changes to styles, presentation, bugs in certain browsers, etc.
