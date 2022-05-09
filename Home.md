@@ -2,7 +2,7 @@ Welcome to the raku/doc wiki!
 
 This page is intended to show an overview of current efforts and future plans related to documentation, both for volunteers (see _Community_ below) and interested parties.
 
-If you are working on something for Raku documentation, please be sure it's listed here; Please also ask to join to the monthly status call to discuss ongoing efforts.
+If you are working on something for Raku documentation, please be sure it's listed here; Please also ask to join to the monthly status call to discuss ongoing efforts or to get involved!
 
 ##  [Blockers](https://github.com/Raku/doc/labels/Blocker)
 ### html build
