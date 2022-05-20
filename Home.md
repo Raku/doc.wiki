@@ -34,7 +34,7 @@ communicate as a team. Starting in May of 2022, there will be some sort of (prob
 
 If you're reading this and on IRC, please join the newly created #raku-doc on IRC.
 
-Interested attendees: [@coke](https://github.com/coke), [@Altai-man](https://github.com/Altai-man), [@codesections](https://GitHub.com/codesections)
+Interested attendees: [@coke](https://github.com/coke), [@Altai-man](https://github.com/Altai-man), [@codesections](https://GitHub.com/codesections), [@dontlaugh](https://github.com/dontlaugh)
 
 ### Squashathons
 Squashathons - we used to be able to get folks together regularly to hack on raku/rakudo/doc issues, but this seems to have stopped. We should probably remove references to this from our meta docs: [#4066](https://github.com/Raku/doc/issues/4066)
