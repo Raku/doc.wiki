@@ -32,6 +32,8 @@ There are a limited number of folks working on Raku/doc and related issues, and 
 communicate as a team. Starting in May of 2022, there will be some sort of (probably) monthly "call". Reach out to
 `[Coke]` or on `#raku-doc` on IRC (see https://raku.org/community/irc) if you want to join (it will be a private meeting but easy to get an invite)
 
+First call will be at https://meet.jit.si/raku-docs-2022-05
+
 If you're reading this and on IRC, please join the newly created #raku-doc on IRC.
 
 Interested attendees: [@coke](https://github.com/coke), [@Altai-man](https://github.com/Altai-man), [@codesections](https://GitHub.com/codesections), [@dontlaugh](https://github.com/dontlaugh)
