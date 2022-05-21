@@ -22,6 +22,9 @@ some which will require discussion, and some which require a simple matter of pr
 ### Dynamic site
 There has been a long standing request to consider migrating the site to a dynamically generated one instead of a statically generated one. There is an effort started some time ago that is available for testing. [temporarily hosted sample](http://164.90.207.89:10010/); [source](https://github.com/Altai-man/docs.raku.org).  This site includes *many* changes, however, not just static to dynamic: new styles, runnable code snippets, updated search, JS, and may be considered a potential solution to several logged issues.
 
+<!--
+Finanalyst: notes that one issue is the primary content vs. the secondary content; (editors then cannot easily edit those secondary files - they are missed) ; also npm/node - purely for highlighting, can build 
+-->
 ## Community
 
 ### IRC
