@@ -29,6 +29,11 @@ The [issues list](https://github.com/Raku/doc/issues/) and this wiki itself cont
 and bugs. Need to map these out into specific action plans, some of which can be resolved by PRs already in progress,
 some which will require discussion, and some which require a simple matter of programming to resolve.
 
+## Documentable
+Master of Documentable is not compatible with master of raku/doc; the new dynamic site is using a branch to work around the issue.
+
+Part of adopting the new dynamic site should include updating master on Documentable; we should also discuss if Documentable is intended to be used by anyone other than consumers of raku/doc and generating an html site.
+
 ## Community
 
 ### IRC
