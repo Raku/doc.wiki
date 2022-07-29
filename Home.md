@@ -4,6 +4,10 @@ This page shows the roadmap related to Raku documentation, both for volunteers (
 
 If you are working on something for Raku documentation, please be sure it's listed here; Please also join to the monthly status call to discuss ongoing efforts or to get involved!
 
+## Needed
+
+Any authors or editors greatly appreciated. Stop by #raku-doc on IRC to chat.
+
 ##  [Blockers](https://github.com/Raku/doc/labels/Blocker)
 
 Any issues currently considered blockers for ongoing work
