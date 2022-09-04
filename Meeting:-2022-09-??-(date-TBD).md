@@ -10,6 +10,8 @@ _TODO_
 
 ## Questions
 
+_Add/review questions ahead of time to make the meeting more effective._
+
 * Who is running the infra for the docs site?
 
 ## Agenda
