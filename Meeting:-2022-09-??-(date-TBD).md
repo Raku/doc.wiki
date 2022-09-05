@@ -2,11 +2,15 @@ Date: 2022-07-??, 1600 UTC (noon Eastern), 30min
 
 [Jit.si call](https://meet.jit.si/raku-docs)
 
-Attendees: _TODO_
+Attendees:
+
+- @Altai-man
 
 ## Objective
 
-_TODO_
+- Work out exact date of the "hard" migration (work out hosting?)
+- Coordinate work on the latest blockers preventing it
+- ...
 
 ## Questions
 
