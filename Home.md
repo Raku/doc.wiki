@@ -25,8 +25,8 @@ Any content changes made until the site cutover will not be reflected on the exi
 ### Dynamic site
 There has been a long standing request to consider migrating the site to a dynamically generated one instead of a statically generated one. There is an effort started some time ago that is available for testing:
 
-[Test/Preview of proposed documentation website](http://164.90.207.89:10010/)
-[GitHub repository for proposed documentation website](https://github.com/Altai-man/docs.raku.org).
+* [Test/Preview of proposed documentation website](http://164.90.207.89:10010/)
+* [GitHub repository for proposed documentation website](https://github.com/Altai-man/docs.raku.org).
 
 This site includes *many* changes, however, not just static to dynamic: new styles, runnable code snippets, updated search, JS, and may be considered a potential solution to several logged issues.
 
