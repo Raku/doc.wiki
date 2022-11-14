@@ -2,24 +2,18 @@
 
 ## t/00-meta.t
     only tests meta.
-## t/01-load.t
-    only has use-ok  Pod::To::BigPage
 ## t/02-pod-valid.t
     tests pod files returned by Test-Files. It would seem all pod in whole repo
     validation by running `perl6 --doc` on file.
-## t/02-tests-valid.t
+## t/03-tests-valid.t
     tests whether all files with .t pass `perl6 --c`, which test pod6 and syntax.
     test of POD6 duplicated on .t files ?
-## t/03-pod6.t
+## t/04-pod6.t
     complains if any file in repo has extension .pod
-## t/04-typegraph.t
-    tests very specific aspects of 'type-graph.txt'
-## t/05-pod-convenience.t
-    Tests for Pod::Convenience
-## t/06-pod-htmlify.t
-    Tests for Pod::Htmlify (not htmlify.p6)
-## t/07-tabs.t
+## t/05-tabs.t
     Tests all files for \t , except for LICENSE, Makefile, customtheme, jquery,png,svg,ico
+## xt/01-raku-version.t
+    Verify the tests are being run with the last 
 ## xt/aspell.t
     Spell check all the pod and most markdown files in the documentation directory.
 
@@ -33,10 +27,12 @@
     text that is part of a code example)
 ## xt/braces.t
     Enforce B<curly braces> and B<square> or B<angle> B<brackets>.
-## xt/code.pws
-    file used in aspell.t
 ## xt/double-dots.t
     Avoid using C<..> - usually a typo for C<.> or C<...>
+## xt/camelia-invocations.t
+   avoid using `m: ...` for code snippets
+## xt/check-signatures.t
+Check the signatures of documented methods against the Rakudo source code.
 ## xt/duplicates.t
     Check for duplicate words in documentation; ignore case.
 
@@ -59,20 +55,38 @@
     Perl 6 level one.
 
     Note: Because of our use of EVAL, avoid concurrency.
+## xt/final-newline.t
+Make sure that text files end in a newline
 ## xt/headings.t
-    Checks for capitalisation, but ONLY for =TITLE and =SUBTITLE.
+    Checks for capitalization, but ONLY for =TITLE and =SUBTITLE.
     It omits all =HEAD lines.
+## xt/lib-test-files.raku
+helper for xt/lib-test-files.t
+## xt/lib-test-files.t
+Test the Test-Files module
 ## xt/links-not-links.t
     Looks at all pod in Language/ Type/ (not Program/)
     counts lines (not instances) of 'https?:' , but removes some acceptable uses
     Embeds all such lines in pod and compiles them
     Checks if number of links after pod evaluation = hrefs in html.
 ## xt/perl-nbsp.t
-    Perl + nbsp
+    Perl followed by a number should have a no-break space. This was more important when we were called Perl 6
     all md + pod in repo
+## xt/pws/code.pws
+    file used in xt/aspell.t - words that appear only in code segments
+## xt/pws/words.pws
+    file used in xt/aspell.t - words that appear in free text in the docs
 ## xt/return-type.t
     any reference to returns after multi method sub
     Language/Type space
+## xt/routine-definitions.t
+Look for Pod sections about method, sub or routine and check that the
+definitions in the first code blocks match the routine form specified in
+the section heading.
+## xt/search-categories.t
+Verify that any X references in the documentation use one of the specific
+whitelisted categories in this file. This helps the search function on the
+site be cohesive and more useful for the end user.
 ## xt/space-after-comma.t
     Ensure any text that isn't a code example has a space after each comma.
 
@@ -84,6 +98,6 @@
 ## xt/type-graph.t
     checks type-graph.t again, but more generic test of types
 ## xt/word-variants.t
-    tests for 12 words with variants
-## xt/words.pws
-    file used in aspell.t
+    tests for words with variant spellings
+## xt/words.t
+    Verify setup of lexicon files used to drive C<xt/aspell.t>.
