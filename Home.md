@@ -16,6 +16,8 @@ Any issues currently considered blockers for ongoing work
 
 ### fix html build
 
+Deprecated: we are moving forward with the dynamic site listed below.
+
 The HTML build requires some specific versions, and the build instructions don't match the README.md currently. While this was considered a blocker, we are going to move to a new build currently under development, so resolving this issue is no longer a blocker.
 
 Any content changes made until the site cutover will not be reflected on the existing site, but will be as soon as the new one goes live.
@@ -28,7 +30,9 @@ There has been a long standing request to consider migrating the site to a dynam
 * [Test/Preview of proposed documentation website](http://164.90.207.89:10010/)
 * [GitHub repository for proposed documentation website](https://github.com/Altai-man/docs.raku.org).
 
-This site includes *many* changes, however, not just static to dynamic: new styles, runnable code snippets, updated search, JS, and may be considered a potential solution to several logged issues.
+This site includes *many* changes, however, not just static to dynamic: new styles, runnable code snippets, updated search, JS, and is considered a potential solution to several logged issues.
+
+The blocker right now is getting infrastructure support to rollout the new site.
 
 ### RSC
 
