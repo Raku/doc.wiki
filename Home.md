@@ -58,7 +58,7 @@ There are a limited number of folks working on Raku/doc and related issues, and 
 communicate as a team. Starting in May of 2022, we've had a monthly call to stay in touch and coordinate on planning for the roadmap.
 be some sort of (probably) monthly "call". Contact info for the call will be posted here, and please reach out on #raku-doc on IRC.
 
-Next call: November 19, noon Eastern time. 
+Next call: December 10, noon Eastern time. 
 
 ### Squashathons
 Squashathons - we used to be able to get folks together regularly to hack on raku/rakudo/doc issues, but this seems to have stopped. We should probably remove references to this from our meta docs: [#4066](https://github.com/Raku/doc/issues/4066)
