@@ -2,7 +2,7 @@ Welcome to the raku/doc wiki!
 
 This page shows the roadmap related to Raku documentation, both for volunteers (see _Community_ below) and interested parties.
 
-If you are working on something for Raku documentation, please be sure it's listed here; Please also join to the monthly status call to discuss ongoing efforts or to get involved!
+If you are working on something for Raku documentation, please be sure it's listed here; Please also join to the monthly status call (Second Saturday every month at noon Eastern time) to discuss ongoing efforts or to get involved!
 
 ## Needed
 
@@ -32,7 +32,7 @@ There has been a long standing request to consider migrating the site to a dynam
 
 This site includes *many* changes, however, not just static to dynamic: new styles, runnable code snippets, updated search, JS, and is considered a potential solution to several logged issues.
 
-The blocker right now is getting infrastructure support to rollout the new site.
+The blocker right now is getting infrastructure support to rollout the new site; There is also some onboarding going in devops which will eventually increase capacity but is currently another mini blocker.
 
 ### RSC
 
