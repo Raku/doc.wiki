@@ -6,7 +6,7 @@ If you are working on something for Raku documentation, please be sure it's list
 
 ## Needed
 
-Any authors or editors greatly appreciated. Stop by #raku-doc on IRC to chat.
+Any authors or editors greatly appreciated. Stop by #raku-doc on IRC to chat; If you can't, an email on perl6-users will eventually find us, or submit a PR to start a conversation, or start a github discussion, etc.
 
 ##  [Blockers](https://github.com/Raku/doc/labels/Blocker)
 
