@@ -4,6 +4,10 @@ This page shows the roadmap related to Raku documentation, both for volunteers (
 
 If you are working on something for Raku documentation, please be sure it's listed here; Please also join to the monthly status call (Second Saturday every month at noon Eastern time at https://meet.jit.si; room: raku-docs) to discuss ongoing efforts or to get involved!
 
+* Feb-11 2023
+* Mar-11 2023
+* Apr-08 2023
+
 ## Needed
 
 Any authors or editors greatly appreciated. Stop by #raku-doc on IRC to chat; If you can't, an email on perl6-users will eventually find us, or submit a PR to start a conversation, or start a github discussion, etc.
