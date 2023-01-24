@@ -14,25 +14,13 @@ Any issues currently considered blockers for ongoing work
 
 ## Issues
 
-### fix html build
+## Milestones
 
-Deprecated: we are moving forward with the dynamic site listed below.
+### New website
 
-The HTML build requires some specific versions, and the build instructions don't match the README.md currently. While this was considered a blocker, we are going to move to a new build currently under development, so resolving this issue is no longer a blocker.
+An effort is underway to replace the existing docs site with new tooling that will allow us to improve the UI, work with the Raku DevOps team to allow for more continuous updates and address many of the issues in this repo tagged with a label of "site".
 
-Any content changes made until the site cutover will not be reflected on the existing site, but will be as soon as the new one goes live.
-
-## Projects
-
-### Dynamic site
-There has been a long standing request to consider migrating the site to a dynamically generated one instead of a statically generated one. There is an effort started some time ago that is available for testing:
-
-* [Test/Preview of proposed documentation website](http://164.90.207.89:10010/)
-* [GitHub repository for proposed documentation website](https://github.com/Altai-man/docs.raku.org).
-
-This site includes *many* changes, however, not just static to dynamic: new styles, runnable code snippets, updated search, JS, and is considered a potential solution to several logged issues.
-
-The blocker right now is getting infrastructure support to rollout the new site; There is also some onboarding going in devops which will eventually increase capacity but is currently another mini blocker.
+See https://github.com/Raku/doc-website which contains the tooling needed to build the new site.
 
 ### RSC
 
@@ -42,20 +30,16 @@ The [issues list](https://github.com/Raku/doc/issues/) and this wiki itself cont
 and bugs. Need to map these out into specific action plans, some of which can be resolved by PRs already in progress,
 some which will require discussion, and some which require a simple matter of programming to resolve.
 
-## Documentable
-Master of Documentable is not compatible with master of raku/doc; the new dynamic site is using a branch to work around the issue.
-
-Part of adopting the new dynamic site should include updating master on Documentable; we should also discuss if Documentable is intended to be used by anyone other than consumers of raku/doc and generating an html site.
-
 ## Community
 
 ### IRC
 #raku-doc - [Logs](https://logs.liz.nl/raku-doc/live.html)
 
-### Meeting
+### Contact
 
 There are a limited number of folks working on Raku/doc and related issues, and it's important that we
-communicate as a team. Starting in May of 2022, we've had a monthly call to stay in touch and coordinate on planning for the roadmap.
+communicate as a team. While IRC and github are our main contact points, we've had a sporadic call to stay in touch and coordinate on planning for the roadmap.
+
 be some sort of (probably) monthly "call". Contact info for the call will be posted here, and please reach out on #raku-doc on IRC.
 
 Last call: December 10, noon Eastern time. 
@@ -78,10 +62,10 @@ Documentation in related projects: Should also consider efforts around:
 * moarvm architectural documentation
 
 ## [Site](https://github.com/Raku/doc/labels/site)
-There are several issues related to the docs.raku.org site; These include some major project items (above), but also potential changes to styles, presentation, bugs in certain browsers, etc.
+There are several issues related to the docs.raku.org site; These include some major project items (above), but also potential changes to styles, presentation, bugs in certain browsers, etc. These will all move to doc-website if still applicable after the new site.
 
 ## Ongoing Work
 After every Rakudo compiler release, we should
 * Create a ticket from the ChangeLog with a checklist for each documentation-worthy change
 * Update the required Rakudo version to run the test suite in xt/01-raku-version.t
-* Cut a documentation release? [#2690](https://github.com/Raku/doc/issues/2690)
+* Cut a documentation release? [#2690](https://github.com/Raku/doc/issues/2690) - at a minimum, we want to be able to publish docs again.
