@@ -2,11 +2,21 @@ Welcome to the raku/doc wiki!
 
 This page shows the roadmap related to Raku documentation, both for volunteers (see _Community_ below) and interested parties.
 
-If you are working on something for Raku documentation, please be sure it's listed here; Please also join to the monthly status call (Second Saturday every month at noon Eastern time at https://meet.jit.si; room: raku-docs) to discuss ongoing efforts or to get involved!
+If you are working on something for Raku documentation, please be sure there's an open ticket on one of the repositories; Please also join the monthly status call (Second Saturday every month at noon Eastern TZ at https://meet.jit.si; room: raku-docs) to discuss ongoing efforts or to get involved!
 
 * Feb-11 2023
 * Mar-11 2023
 * Apr-08 2023
+
+## Repositories
+
+Documentation work for the Raku community is split over several repositories:
+
+* [doc](https://github.com/Raku/doc) - This repo. The docs for the Raku language, including some information about specific compilers **_content authors_**
+* [doc-website](https://github.com/Raku/doc-website) - For building and deploying the HTML website for raku/doc. Expected to be live by end of February 2023 **_web, module developers, content authors_**
+* [rakudoc](https://github.com/Raku/rakudoc) - A command line reader for raku documentation - can be used with this repository or installed modules **_module developers_**
+* [npm](https://github.com/Raku/npm) - Compiler tooling - documentation exists on architecture and opcodes available for compiler writings **_core developers, documenters_**
+* [moarvm](https://github.com/moarvm/moarvm) - primary VM backend for nqp - documentation on VM architecture **_core developers_**
 
 ## Needed
 
