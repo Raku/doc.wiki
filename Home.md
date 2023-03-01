@@ -38,3 +38,15 @@ You don't have to understand raku when you start; the community can help you wit
 After every Rakudo compiler release, we should
 * Create a ticket from the ChangeLog with a checklist for each documentation-worthy change
 * Update the required Rakudo version to run the test suite in xt/01-raku-version.t
+
+### Roles
+In no particular order: <!-- each of these could use a sentence or two of description -->
+* Product Owner
+* Front End (web)
+* Authors
+* Editors
+* QA - web
+* QA - code
+* POD6/Documentation Tooling
+* Users ( primarily via the web)
+* DevOps
