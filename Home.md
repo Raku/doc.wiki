@@ -3,7 +3,7 @@ Welcome to the raku/doc wiki!
 This page shows the roadmap related to Raku documentation, both for volunteers (see _Community_ below) and interested parties.
 
 If you are working on something for Raku documentation, please be sure there's an open ticket on one of the repositories; Please also join the monthly status call (Second Saturday every month at noon Eastern TZ at https://meet.jit.si; room: raku-docs) to discuss ongoing efforts or to get involved!
-Upcoming calls on Mar-11, Apr-08
+Upcoming calls on Apr-08 (March call cancelled due to great success of collaboration on irc&github!)
 
 ## Repositories
 
