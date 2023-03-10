@@ -11,11 +11,11 @@ Raku/doc wiki
 * [Ultimate-objectives-of-the-Perl-6-documentation-tooling](/Raku/doc/wiki/Ultimate-objectives-of-the-Perl-6-documentation-tooling)
 
 # Minutes
-* [Meetings-Agendas-Minutes.md](/Raku/doc/wiki)
-* [Minutes:-2023-02-11.md](/Raku/doc/wiki)
-* [Meeting:-2022-09-??-(date-TBD).md](/Raku/doc/wiki)
-* [Meeting:-2022-07-09.md](/Raku/doc/wiki)
-* [Minutes:-2022-05-21.md](/Raku/doc/wiki)
+* [Meetings-Agendas-Minutes](/Raku/doc/wiki/Meetings-Agendas-Minutes)
+* [Minutes:-2023-02-11](/Raku/doc/wiki/Minutes:-2023-02-11)
+* [Meeting:-2022-09-??-(date-TBD)](/Raku/doc/wiki/Meeting:-2022-09-??-(date-TBD))
+* [Meeting:-2022-07-09](/Raku/doc/wiki/Meeting:-2022-07-09)
+* [Minutes:-2022-05-21](/Raku/doc/wiki/Minutes:-2022-05-21)
 
 # Archive
 * [ARCHIVE:-A-Redesign-of-the-Perl-6-Documentation-System.md](/Raku/doc/wiki)
