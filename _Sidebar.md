@@ -12,7 +12,6 @@ Raku/doc wiki
 
 # Minutes
 * [Minutes:-2023-02-11](/Raku/doc/wiki/Minutes:-2023-02-11)
-* [Meeting:-2022-09-??-(date-TBD)](/Raku/doc/wiki/Meeting:-2022-09-??-(date-TBD))
 * [Meeting:-2022-07-09](/Raku/doc/wiki/Meeting:-2022-07-09)
 * [Minutes:-2022-05-21](/Raku/doc/wiki/Minutes:-2022-05-21)
 
