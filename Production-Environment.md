@@ -1,1 +1,0 @@
-_NOTE: This refers to 2022 docs initiatives_
