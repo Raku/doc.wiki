@@ -16,6 +16,6 @@ Raku/doc wiki
 * [Minutes:-2022-05-21](/Raku/doc/wiki/Minutes:-2022-05-21)
 
 # Archive
-* [ARCHIVE:-A-Redesign-of-the-Perl-6-Documentation-System.md](/Raku/doc/wiki)
-* [ARCHIVE:-Redesign-2019.md](/Raku/doc/wiki)
-* [ARCHIVE:-Reorganization:-docs.perl6.org.md](/Raku/doc/wiki)
+* [ARCHIVE:-A-Redesign-of-the-Perl-6-Documentation-System](/Raku/doc/wiki/ARCHIVE:-A-Redesign-of-the-Perl-6-Documentation-System)
+* [ARCHIVE:-Redesign-2019](/Raku/doc/wiki/ARCHIVE:-Redesign-2019)
+* [ARCHIVE:-Reorganization:-docs.perl6.org](/Raku/doc/wiki/ARCHIVE:-Reorganization:-docs.perl6.org)
