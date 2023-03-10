@@ -10,9 +10,7 @@ Upcoming calls on Apr-08 (March call cancelled due to great success of collabora
 Documentation work for the Raku community is split over several repositories:
 
 * [doc](https://github.com/Raku/doc) - This repo. The docs for the Raku language, including some information about specific compilers **_content authors_**
-   * [milestones](https://github.com/Raku/doc/milestones)
 * [doc-website](https://github.com/Raku/doc-website) - For building and deploying the HTML website for raku/doc. **_web, module developers, content authors_**
-   * [milestones](https://github.com/Raku/doc-website/milestones)
 * [rakudoc](https://github.com/Raku/rakudoc) - A command line reader for raku documentation - can be used with this repository or installed modules **_module developers_**
 * [npm](https://github.com/Raku/npm) - Compiler tooling - documentation exists on architecture and opcodes available for compiler writings **_core developers, documenters_**
 * [moarvm](https://github.com/moarvm/moarvm) - primary VM backend for nqp - documentation on VM architecture **_core developers_**
@@ -20,7 +18,13 @@ Documentation work for the Raku community is split over several repositories:
 
 We have defined several milestones on various projects (linked above) - doc & doc-website both have milestones schedule by quarter, showing the priority of tickets in the short term. Anything that doesn't have a milestone is part of the backlog, and may need some grooming. If you want to volunteer for a ticket but are unsure how to proceed, please join IRC and ask.
 
-_We should pick a documentation tag for the other repos and link to a selected subset of tickets, if any_
+| Milestone | Desc | raku/doc | raku/doc-website | nqp
+|--|--|--|--|--|
+| * | All doc tickets |  [issues](https://github.com/Raku/doc/issues) | [issues](https://github.com/Raku/doc-website/issues) | [issues](https://github.com/raku/nqp/issues?q=is%3Aissue+is%3Aopen+documentation+label%3ADocumentation)
+| 2023-Q1 | due by March | [issues](https://github.com/Raku/doc/milestone/4) | [issues](https://github.com/Raku/doc-website/milestone/3)
+| 2023-Q2 | due by June  | [issues](https://github.com/Raku/doc/milestone/5) | [issues](https://github.com/Raku/doc-website/milestone/4)
+| backlog | lowest priority | [issues](https://github.com/Raku/doc/milestone/6) |
+
 
 ## Needed
 
