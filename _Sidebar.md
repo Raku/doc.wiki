@@ -1,6 +1,6 @@
 Raku/doc wiki
 
-# [Home]
+# [Home](Home.md)
 
 # Misc
 * [CaC---Compare-and-contrast.md]
