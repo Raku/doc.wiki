@@ -11,7 +11,7 @@ Documentation work for the Raku community is split over several repositories:
 * [doc](https://github.com/Raku/doc) - This repo. The docs for the Raku language, including some information about specific compilers **_content authors_**
 * [doc-website](https://github.com/Raku/doc-website) - For building and deploying the HTML website for raku/doc. **_web, module developers, content authors_**
 * [rakudoc](https://github.com/Raku/rakudoc) - A command line reader for raku documentation - can be used with this repository or installed modules **_module developers_**
-* [npm](https://github.com/Raku/npm) - Compiler tooling - documentation exists on architecture and opcodes available for compiler writings **_core developers, documenters_**
+* [nqp](https://github.com/Raku/nqp) - Compiler tooling - documentation exists on architecture and opcodes available for compiler writings **_core developers, documenters_**
 * [moarvm](https://github.com/moarvm/moarvm) - primary VM backend for nqp - documentation on VM architecture **_core developers_**
 * [Raku Steering Council meeting](https://github.com/Raku/Raku-Steering-Council/blob/main/minutes/20220402.md) - these need to be converted to actionable items or discussions in doc repositories.
 
