@@ -7,6 +7,7 @@ If you are working on something for Raku documentation, please be sure there's a
 Next calls:
 * May 20, 2023 (Which is rescheduled due to a conflict)
 * June 10, 2023
+* August 12, 2023
 
 ## Repositories
 
