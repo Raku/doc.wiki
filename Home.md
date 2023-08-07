@@ -5,8 +5,6 @@ This page shows the roadmap related to Raku documentation, both for volunteers (
 If you are working on something for Raku documentation, please be sure there's an open ticket on one of the repositories; Please also join the monthly status call (Second Saturday every month at noon Eastern TZ at https://meet.jit.si; room: raku-docs) to discuss ongoing efforts or to get involved! _some calls skipped due to collab of irc/github working as intended!_
 
 Next calls:
-* May 20, 2023 (Which is rescheduled due to a conflict)
-* June 10, 2023
 * August 12, 2023
 
 ## Repositories
