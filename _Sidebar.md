@@ -7,7 +7,7 @@ Raku/doc wiki
 * [Document-file-specification](/Raku/doc/wiki/Document-file-specification)
 * [Proposal:-p6doc-server](/Raku/doc/wiki/Proposal:-p6doc-server)
 * [Suggested-Perl-6-project-for-the-Google-Summer-of-Code](/Raku/doc/wiki/Suggested-Perl-6-project-for-the-Google-Summer-of-Code)
-* [Test-suite-for-html-rendered-perl6-documentation-source](/Raku/doc/wiki/Test-suite-for-html-rendered-perl6-documentation-source)
+* [Test-suite-for-html-rendered-Raku-documentation-source](/Raku/doc/wiki/Test-suite-for-html-rendered-Raku-documentation-source)
 * [Ultimate-objectives-of-the-Perl-6-documentation-tooling](/Raku/doc/wiki/Ultimate-objectives-of-the-Perl-6-documentation-tooling)
 
 # Minutes
