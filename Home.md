@@ -23,7 +23,7 @@ We have defined several milestones on various projects (linked above) - doc & do
 | Milestone | Desc | raku/doc | raku/doc-website | nqp
 |--|--|--|--|--|
 | * | All doc tickets |  [issues](https://github.com/Raku/doc/issues) | [issues](https://github.com/Raku/doc-website/issues) | [issues](https://github.com/raku/nqp/issues?q=is%3Aissue+is%3Aopen+documentation+label%3ADocumentation)
-| 2023-Q3 | due by September| [issues](https://github.com/Raku/doc/milestone/7) | [issues](https://github.com/Raku/doc-website/milestone/5)
+| 2023-43 | due by 2023-12-31| [issues](https://github.com/Raku/doc/milestone/8) | [issues](https://github.com/Raku/doc-website/milestone/6)
 | backlog | lowest priority | [issues](https://github.com/Raku/doc/milestone/6) |
 
 ## Needed
